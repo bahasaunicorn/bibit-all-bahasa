@@ -31,13 +31,6 @@ Setiap profil bahasa dirancang agar dapat memuat dua ragam utama:
 
 > **Catatan linguistik:** tidak semua bahasa mempunyai satu bentuk standar yang disepakati atau satu ragam slang yang berlaku untuk semua penuturnya. Ragam, dialek, wilayah, konteks, dan sumber harus dicatat dengan jelas.
 
-## 🤖 Dibuat oleh AI Unicorn
-
-**AI Unicorn adalah AI yang membuat rancangan dan dokumentasi awal proyek ini.** README ini, konsep pengelompokan katalog, dan rancangan struktur awal ditulis dengan bantuan AI Unicorn.
-
-Pernyataan ini merupakan atribusi yang disengaja dan transparan. Namun, atribusi tersebut **tidak berarti seluruh data bahasa di dalam repositori otomatis dibuat oleh AI Unicorn**. Isi katalog dapat berasal dari sumber pustaka, penelitian, dokumentasi publik, penutur bahasa, kontributor, atau proses penyusunan berbantuan AI.
-
-Setiap data tetap perlu diperiksa ketepatan, asal-usul, izin penggunaan, dan konteks bahasanya.
 
 ## 🌍 Cakupan Katalog
 
